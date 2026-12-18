@@ -1,6 +1,6 @@
 # Pinkání pro Android
 
-[Stáhnout Pinkání 1.0 (APK)](https://github.com/RobertBenedikt/pinkani/releases/download/v1.0/Pinkani.apk)
+[Stáhnout Pinkání 1.0 (APK)](https://raw.githubusercontent.com/RobertBenedikt/pinkani/main/Pinkani.apk)
 
 ![QR kód pro stažení APK](Pinkani-QR.png)
 
