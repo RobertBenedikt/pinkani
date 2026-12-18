@@ -1,16 +1,18 @@
 # Pinkání pro Android
 
-[Stáhnout Pinkání 1.1 (APK)](https://raw.githubusercontent.com/RobertBenedikt/pinkani/main/Pinkani.apk)
+[Stáhnout Pinkání 1.2 (APK)](https://raw.githubusercontent.com/RobertBenedikt/pinkani/main/Pinkani.apk)
 
 ![QR kód pro stažení APK](Pinkani-QR.png)
 
 Otevři stažený soubor na telefonu s Androidem 6 nebo novějším a zvol Instalovat.
 
-Ve dvou použijte stejnou důvěryhodnou domácí Wi-Fi. Na prvním telefonu zvol **Založit hru**. Na druhém zvol **Připojit se** a opiš adresu z prvního telefonu. Hra přijme prvního připojeného hráče bez hesla.
+Ve dvou použijte stejnou důvěryhodnou domácí Wi-Fi. Na prvním telefonu zvol **Založit hru**. Na druhém zvol **Připojit se**. Hra se připojí automaticky. Pokud síť blokuje vyhledávání, zvol **Zadat IP ručně**. Hra přijme prvního připojeného hráče bez hesla.
 
 Prstem posouvej zelenou pálku dole. Kdo dá tři góly, vyhrává. Sám si můžeš zahrát **Trénink**.
 
-## Verze 1.1
+## Verze 1.2
+
+Číslo nainstalované verze najdeš v menu. Při spuštění se hra pokusí stáhnout z GitHubu informace o verzi a případnou aktualizaci. Instalaci potvrď klepnutím na Instalovat a v systémovém dialogu Androidu. Klepnutím na verzi můžeš kontrolu zopakovat. Z verze 1.1 aktualizuj ručně na obou telefonech.
 
 Aktualizuj oba telefony. V tréninku a při založení hry si vyber obtížnost Lehká, Střední nebo Turbo. Míček při výměně zrychluje. Po třetím gólu začne za tři sekundy další zápas. Pro ukončení klepni nahoře na Menu.
 
