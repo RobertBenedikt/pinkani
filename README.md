@@ -1,6 +1,6 @@
 # Pinkání pro Android
 
-[Stáhnout Pinkání 1.4 (APK)](https://raw.githubusercontent.com/RobertBenedikt/pinkani/main/Pinkani.apk)
+[Stáhnout Pinkání 1.5 (APK)](https://raw.githubusercontent.com/RobertBenedikt/pinkani/main/Pinkani.apk)
 
 ![QR kód pro stažení APK](Pinkani-QR.png)
 
@@ -10,7 +10,9 @@ Ve dvou použijte stejnou důvěryhodnou domácí Wi-Fi. Na prvním telefonu zvo
 
 Prstem posouvej zelenou pálku dole. Kdo dá tři góly, vyhrává. Sám si můžeš zahrát **Trénink**.
 
-## Verze 1.4
+## Verze 1.5
+
+Bez internetu zvol **Poslat hru offline → Poslat APK** a v nabídce sdílení vyber Bluetooth. Příjemce přijme soubor a otevře Pinkani.apk. Pokud zařízení odmítá APK, zkus **Poslat ZIP** a archiv před instalací rozbal. Dostupnost Bluetooth závisí na telefonu. Další možností je Quick Share se zapnutou Wi-Fi a Bluetooth.
 
 V hlavním menu klepni na **Ukázat QR kód**. Soupeř si fotoaparátem načte odkaz na aktuální APK. Internet ke stažení potřebuje jen druhý telefon.
 
